@@ -1,0 +1,11 @@
+area,evidence,result,risk,implication
+Data reliability,"468,421 eligible observations",Review,Farm list inferred,Obtain the authoritative farm register
+Prediction quality,26.4% of known later events selected,Defer,Most events missed,Establish an acceptable miss rate with operators
+Calibration,"Later ECE 0.0063, unseen ECE 0.0039",Monitor,Sparse high scores,Track calibration by plot and season
+Generalization,"Later ROC area 0.677, unseen 0.675",Review,Only simulated plots,Test a separate season and farm network
+Multimodal value,Configuration B selected for later dates,Review,Added input and compute costs,Require repeatable gains for added modalities
+Capacity,"70,263 selected of 70,263 slots",Pass,No daily routing information,Keep the floor rule and define daily batches
+Cost performance,"277,087 to 295,583 units saved on later dates",Review,Assumed benefit of a review,Verify costs in shadow operation
+Uncertainty,0.88% coverage for losses of 20% or more,Defer,Large losses understated,Test conditional intervals on independent evidence
+Adversarial isolation,28 paired tests passed,Pass,Closed vocabulary loses novel observations,Keep raw notes isolated and audit new wording
+Operational reliability,38 scenario runs including controls,Review,Local execution only,"Test feed delays, outages and batch limits"

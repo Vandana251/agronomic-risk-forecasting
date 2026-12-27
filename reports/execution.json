@@ -1,0 +1,32 @@
+[
+  {
+    "notebook": "01_Data_Reconciliation_and_Audit.ipynb",
+    "seconds": 11.107133042009082,
+    "code_cells": 5,
+    "sampled_peak_MiB": 1490.796875
+  },
+  {
+    "notebook": "02_Feature_Engineering_and_Plot_Segmentation.ipynb",
+    "seconds": 6.39283087500371,
+    "code_cells": 4,
+    "sampled_peak_MiB": 1258.234375
+  },
+  {
+    "notebook": "03_Multimodal_Ablation_and_Modeling.ipynb",
+    "seconds": 65.41009254199162,
+    "code_cells": 6,
+    "sampled_peak_MiB": 2072.71875
+  },
+  {
+    "notebook": "04_Cost_Optimization_and_Review_Queue.ipynb",
+    "seconds": 11.99606395799492,
+    "code_cells": 5,
+    "sampled_peak_MiB": 1847.3125
+  },
+  {
+    "notebook": "05_Failure_Analysis_and_Readiness_Tests.ipynb",
+    "seconds": 4.746986833008123,
+    "code_cells": 5,
+    "sampled_peak_MiB": 1266.046875
+  }
+]

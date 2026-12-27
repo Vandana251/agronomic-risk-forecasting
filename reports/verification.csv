@@ -1,0 +1,12 @@
+Deliverable,Status,Evidence
+Notebook 1,Verified,"5 code cells, 1 figure, 11 tables, 11.1 seconds"
+Notebook 2,Verified,"4 code cells, 1 figure, 7 tables, 6.4 seconds"
+Notebook 3,Verified,"6 code cells, 5 figures, 10 tables, 65.4 seconds"
+Notebook 4,Verified,"5 code cells, 2 figures, 7 tables, 12.0 seconds"
+Notebook 5,Verified,"5 code cells, 1 figure, 7 tables, 4.7 seconds"
+Data artifacts,Verified,"All 500,000 source rows traced, 468,421 unique eligible IDs, 19,600 plots"
+Held-out predictions,Verified,"180,098 observations, matched populations and finite metrics"
+Model artifacts,Verified,"26 classifier, regressor and preprocessing bundles reloaded and scored, segmentation reloaded"
+Review queue,Verified,"70,263 reviews, exact integer ceiling, both test queues within capacity"
+Failure tests,Verified,"38 scenario runs, 28 paired injection checks"
+Final report,Verified,"Sponsor report, readiness assessment, runtime, dependencies and all viewer IDs checked"

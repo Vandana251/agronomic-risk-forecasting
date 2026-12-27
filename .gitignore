@@ -1,0 +1,12 @@
+# Files exceeding GitHub's 100 MB single-file limit
+data/original/UC04_Agriculture_Unclean_500k.json
+data/outputs/all_record_decisions.csv
+
+# Python & Jupyter artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+Thumbs.db

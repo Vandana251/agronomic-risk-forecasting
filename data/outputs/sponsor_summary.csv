@@ -1,0 +1,12 @@
+measure,count
+Delivered objects,500000.0
+Repeated deliveries removed,10000.0
+Distinct event IDs,490000.0
+Eligible observations,468421.0
+Unresolved event IDs,21579.0
+Outside decision view including repeats,31579.0
+Field review ceiling,70263.0
+Selected reviews,70263.0
+Share reviewed,0.14999967977524492
+Weak evidence in queue,28389.0
+Expected saving in units,1462933.6025289192

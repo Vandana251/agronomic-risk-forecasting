@@ -1,0 +1,62 @@
+column,family,meaning,dtype
+record_id,audit only,record id,object
+plot_id,audit only,plot id,object
+farm_id,audit only,farm id,object
+observed_at,audit only,observed at,"datetime64[ns, UTC]"
+crop_type,audit only,crop type,object
+conflicting_delivery,audit only,conflicting delivery,bool
+soil_moisture_pct,current,soil moisture pct,float64
+air_temperature_c,current,air temperature c,float64
+rainfall_mm,current,rainfall mm,float64
+canopy_index,current,canopy index,float64
+growth_day,current,growth day,float64
+missing_soil_moisture_pct,current,missing soil moisture pct,int8
+missing_air_temperature_c,current,missing air temperature c,int8
+missing_rainfall_mm,current,missing rainfall mm,int8
+missing_canopy_index,current,missing canopy index,int8
+missing_growth_day,current,missing growth day,int8
+maize,current,crop indicator for maize,int8
+wheat,current,crop indicator for wheat,int8
+soybean,current,crop indicator for soybean,int8
+unspecified,current,crop indicator for unspecified,int8
+prior_count,history,prior count,float32
+no_history,history,no history,float32
+gap_days,history,gap days,float32
+soil_moisture_pct_lag,history,previous visit for soil_moisture_pct,float32
+soil_moisture_pct_delta,history,current minus previous visit for soil_moisture_pct,float32
+soil_moisture_pct_mean3,history,mean of three preceding visits for soil_moisture_pct,float32
+soil_moisture_pct_mean7,history,mean of seven preceding visits for soil_moisture_pct,float32
+soil_moisture_pct_sd7,history,sample SD of seven preceding visits for soil_moisture_pct,float32
+air_temperature_c_lag,history,previous visit for air_temperature_c,float32
+air_temperature_c_delta,history,current minus previous visit for air_temperature_c,float32
+air_temperature_c_mean3,history,mean of three preceding visits for air_temperature_c,float32
+air_temperature_c_mean7,history,mean of seven preceding visits for air_temperature_c,float32
+air_temperature_c_sd7,history,sample SD of seven preceding visits for air_temperature_c,float32
+rainfall_mm_lag,history,previous visit for rainfall_mm,float32
+rainfall_mm_delta,history,current minus previous visit for rainfall_mm,float32
+rainfall_mm_mean3,history,mean of three preceding visits for rainfall_mm,float32
+rainfall_mm_mean7,history,mean of seven preceding visits for rainfall_mm,float32
+rainfall_mm_sd7,history,sample SD of seven preceding visits for rainfall_mm,float32
+canopy_index_lag,history,previous visit for canopy_index,float32
+canopy_index_delta,history,current minus previous visit for canopy_index,float32
+canopy_index_mean3,history,mean of three preceding visits for canopy_index,float32
+canopy_index_mean7,history,mean of seven preceding visits for canopy_index,float32
+canopy_index_sd7,history,sample SD of seven preceding visits for canopy_index,float32
+safe_note,text,safe note,object
+note_missing,text,note missing,int64
+note_suspicious,text,note suspicious,int64
+note_sanitized,text,note sanitized,int64
+pixel_mean,patch,pixel mean,float32
+pixel_sd,patch,pixel sd,float32
+pixel_min,patch,pixel min,float32
+pixel_max,patch,pixel max,float32
+pixel_median,patch,pixel median,float32
+horizontal_change,patch,horizontal change,float32
+vertical_change,patch,vertical change,float32
+patch_valid,patch,patch valid,float32
+patch_absent,patch,patch absent,float32
+patch_invalid,patch,patch invalid,float32
+fold,audit only,fold,int64
+split,audit only,split,object
+group_reason,audit only,group reason,object
+segment,audit only,segment,object

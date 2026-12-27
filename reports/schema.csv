@@ -1,0 +1,2 @@
+schema,count
+"(('canopy_patch', 'crop_type', 'farm_id', 'field_note', 'measurements', 'observed_at', 'outcome', 'plot_id', 'record_id'), ('air_temperature_c', 'canopy_index', 'growth_day', 'rainfall_mm', 'soil_moisture_pct'), ('stress_event_next_7d', 'yield_loss_pct_next_7d'))",500000
